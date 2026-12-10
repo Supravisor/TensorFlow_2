@@ -1,4 +1,4 @@
-# TensorFlow 2.0
+# TensorFlow Core Learning Algorithms
 This is a TensorFlow 2.0 console for learning algorithms.
 * linear regression
 * classification
